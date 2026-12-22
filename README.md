@@ -4,6 +4,9 @@ La sesión del lado del navegador para los productos que usan `auth-go`. No guar
 producto (`/auth/session`) quién entró y manda a `/auth/login` o `/auth/logout` cuando hace falta. No trae estilos;
 cada producto dibuja su menú de cuenta con su diseño.
 
+Para conectar un producto nuevo de principio a fin (el cliente en Seedle, el backend con `auth-go` y las variables):
+`identity-server/docs/conectar-un-producto.md`.
+
 ## Instalar
 
 Cada versión se publica ya compilada en las releases del repo:
